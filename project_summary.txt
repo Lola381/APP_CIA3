@@ -1,0 +1,30 @@
+Project Title: CHRIST University Smart Student Feedback AI
+Technology Stack: Python, Streamlit, Pandas, Plotly Express
+
+What I've Done:
+1. Revamped the Application Interface:
+    - Applied custom CSS with the "Inter" typeface for a modern look.
+    - Switched the theme to match deep blue and gold aesthetics for a premium university feel.
+    - Designed custom Metrics summary "Stat Cards" with hover effects.
+    - Created an elegant UI without relying on emojis, keeping the design clean and professional.
+
+2. Enhanced the Data Dashboard:
+    - Filter System: Added a sidebar that allows users to filter feedback by Department and Sentiment logic.
+    - Advanced Visualizations: Built beautiful Plotly charts including a 'Department Mentions Share' pie chart, 'Sentiment Depth' bar chart, and a 'Sentiment Trend Over Time' line chart.
+    - Data Export: Added a functional "Export Data (CSV)" button in the sidebar.
+    - Data Reset: Added a functional "Reset All Data" option to wipe session data cleanly.
+
+3. Refined Feedback Submission:
+    - Added UI polish such as a simulated "AI Analyzing" spinner delay during form submissions.
+    - Live Feed: Integrated a live feed system updating the sidebar dynamically with the 3 most recently added feedbacks.
+
+4. Implemented Real-Time NLP Processing:
+    - Initialized an empty data store ensuring only genuine user inputs are recorded in the dataframe.
+    - Successfully handled multiple UI tab navigations dynamically based on live interaction.
+
+How I Did It:
+- Streamlit's Container/Session State: The tool uses `st.session_state` to store and persist feedback data (`feedback_data` DataFrame) across multiple app interactions or reloads without losing new user submissions.
+- Data Transformation (Pandas): I used pandas `.loc`, `pd.concat`, `.groupby`, and `.to_csv` functions to compute logic like 'Positivity Ratio', generate the Time Trend data, and handle file downloads.
+- Plotting (Plotly): Utilized `px.bar`, `px.pie`, and `px.line` to create aesthetically matched interactive charts. The margins and layouts were overridden via `.update_layout()` to blend perfectly with Streamlit components.
+- Pattern Matching (Regex): Used basic rule-based `re.search` against pre-defined Department categories and Sentiment keywords (e.g., matching positive vs negative word counts) to process raw user feedback. 
+- Custom Stying (CSS): Injected targeted HTML style tags using `st.markdown(..., unsafe_allow_html=True)` to override Streamlit’s default button colors, borders, and main layout structure.

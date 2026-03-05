@@ -1,0 +1,22 @@
+Mock Student Feedback Reviews
+---
+1. The new projectors in the main block are really clear and the classroom is well-lit.
+2. The cafeteria food was cold today, and the queues were unacceptably long.
+3. Library reading rooms are an excellent, quiet place to study for my CIAs.
+4. The Moodle portal was down during the assignment submission deadline. Extremely frustrating!
+5. Wi-fi speed in the central campus area is decent, but nothing special.
+6. Professor Smith's data science lecture was brilliant and very helpful for the project.
+7. Washrooms on the 4th floor have a broken tap that urgently needs fixing.
+8. The new parking arrangement is confusing, but I still found a spot eventually.
+9. I love the new seating arrangements in the knowledge center. Very comfortable.
+10. The router in the lab kept disconnecting my laptop. Terrible network experience.
+11. Lunch at the canteen was alright today, standard meal.
+12. The syllabus for the new semester looks interesting and well-structured.
+13. Elevator 2 in the academic block is making weird noises and is very slow.
+14. The campus Wi-Fi connection is fast and stable today.
+15. The librarian was quite rude when I asked about a journal reservation.
+16. Auditorium AC was functioning smoothly during yesterday's event.
+17. The coffee machine in the main building beverage area is out of order again.
+18. I had a great interaction with the faculty regarding my research paper.
+19. The login portal for the student KP dashboard is taking too long to load.
+20. Classroom chairs in the annex building are a bit stiff but manageable.
